@@ -9,11 +9,11 @@
     "thresholdPct": 3,
     "notify": true,
     "addedAt": 1793978460143,
-    "lastCheckedAt": 1795877866446,
-    "currentPrice": 298001,
+    "lastCheckedAt": 1795885069900,
+    "currentPrice": 443716,
     "targetPrice": 280000,
-    "lastNotifiedAt": 1795848431331,
-    "lastNotifyPrice": 298280
+    "lastNotifiedAt": 1795885069995,
+    "lastNotifyPrice": 443716
   },
   {
     "id": "e64b2f25-f835-4da6-af73-01860f4cce44",
@@ -22,11 +22,11 @@
     "name": "SZBOX Ryzen AI MAX 395 Мини-ПК Gaming 128 ГБ LPDDR5X 128GB",
     "brand": "Нет бренда",
     "marketplace": "wb",
-    "image": "https://basket-50.wbbasket.ru/vol17042/part1704280/1704280114/images/big/1.webp?picsUpdate=0",
+    "image": "https://mow-basket-cdn-36.geobasket.ru/vol17042/part1704280/1704280114/images/big/1.webp?picsUpdate=0",
     "thresholdPct": 5,
     "notify": true,
     "addedAt": 1794080011028,
-    "lastCheckedAt": 1795877874474,
+    "lastCheckedAt": 1795885080340,
     "currentPrice": 318682,
     "targetPrice": 300000
   },
@@ -40,7 +40,7 @@
     "thresholdPct": 10,
     "notify": true,
     "addedAt": 1794249205171,
-    "lastCheckedAt": 1795877893293,
+    "lastCheckedAt": 1795885103896,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5d4de05456324fd5a5d1ea3a68b658d6a.jpg",
     "currentPrice": 295365,
     "dutyPrice": 44487,
@@ -57,7 +57,7 @@
     "thresholdPct": 10,
     "notify": true,
     "addedAt": 1794249225768,
-    "lastCheckedAt": 1795877910637,
+    "lastCheckedAt": 1795885128436,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfc4103440f6d4e2da609298687e45cbeV.jpg",
     "currentPrice": 289131,
     "dutyPrice": 44487,
@@ -74,11 +74,11 @@
     "thresholdPct": 10,
     "notify": true,
     "addedAt": 1794249241517,
-    "lastCheckedAt": 1795877928694,
+    "lastCheckedAt": 1795885151955,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S603df4787c2340ebb122fc45e20c142aj.jpg",
-    "currentPrice": 324464,
-    "dutyPrice": 48962,
-    "lastNotifiedAt": 1795848485788,
-    "lastNotifyPrice": 324767
+    "currentPrice": 484274,
+    "dutyPrice": 74195,
+    "lastNotifiedAt": 1795885151955,
+    "lastNotifyPrice": 484274
   }
 ]
