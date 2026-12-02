@@ -9,11 +9,11 @@
     "thresholdPct": 3,
     "notify": true,
     "addedAt": 1793978460143,
-    "lastCheckedAt": 1796151465967,
-    "currentPrice": 446793,
+    "lastCheckedAt": 1796187468327,
+    "currentPrice": 300068,
     "targetPrice": 280000,
-    "lastNotifiedAt": 1796144265969,
-    "lastNotifyPrice": 446793
+    "lastNotifiedAt": 1796187468722,
+    "lastNotifyPrice": 300068
   },
   {
     "id": "e64b2f25-f835-4da6-af73-01860f4cce44",
@@ -26,7 +26,7 @@
     "thresholdPct": 5,
     "notify": true,
     "addedAt": 1794080011028,
-    "lastCheckedAt": 1796151472910,
+    "lastCheckedAt": 1796187476426,
     "currentPrice": 318682,
     "targetPrice": 300000
   },
@@ -40,10 +40,10 @@
     "thresholdPct": 10,
     "notify": true,
     "addedAt": 1794249205171,
-    "lastCheckedAt": 1796151488440,
+    "lastCheckedAt": 1796187492260,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5d4de05456324fd5a5d1ea3a68b658d6a.jpg",
     "currentPrice": 297413,
-    "dutyPrice": 44948,
+    "dutyPrice": 44941,
     "lastNotifiedAt": 1794682391696,
     "lastNotifyPrice": 295158
   },
@@ -57,10 +57,10 @@
     "thresholdPct": 10,
     "notify": true,
     "addedAt": 1794249225768,
-    "lastCheckedAt": 1796151503739,
+    "lastCheckedAt": 1796187509689,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfc4103440f6d4e2da609298687e45cbeV.jpg",
     "currentPrice": 291136,
-    "dutyPrice": 44948,
+    "dutyPrice": 44941,
     "lastNotifiedAt": 1794682406099,
     "lastNotifyPrice": 288928
   },
@@ -74,11 +74,11 @@
     "thresholdPct": 10,
     "notify": true,
     "addedAt": 1794249241517,
-    "lastCheckedAt": 1796151519248,
+    "lastCheckedAt": 1796187527772,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S603df4787c2340ebb122fc45e20c142aj.jpg",
-    "currentPrice": 487632,
-    "dutyPrice": 74862,
-    "lastNotifiedAt": 1796137175608,
-    "lastNotifyPrice": 487632
+    "currentPrice": 326714,
+    "dutyPrice": 49447,
+    "lastNotifiedAt": 1796187527772,
+    "lastNotifyPrice": 326714
   }
 ]
