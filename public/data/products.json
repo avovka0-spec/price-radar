@@ -9,11 +9,11 @@
     "thresholdPct": 3,
     "notify": true,
     "addedAt": 1793978460143,
-    "lastCheckedAt": 1796389063677,
-    "currentPrice": 302868,
+    "lastCheckedAt": 1796396264394,
+    "currentPrice": 473435,
     "targetPrice": 280000,
-    "lastNotifiedAt": 1796360319294,
-    "lastNotifyPrice": 302734
+    "lastNotifiedAt": 1796396264502,
+    "lastNotifyPrice": 473435
   },
   {
     "id": "e64b2f25-f835-4da6-af73-01860f4cce44",
@@ -26,7 +26,7 @@
     "thresholdPct": 5,
     "notify": true,
     "addedAt": 1794080011028,
-    "lastCheckedAt": 1796389070518,
+    "lastCheckedAt": 1796396271679,
     "currentPrice": 318682,
     "targetPrice": 300000
   },
@@ -40,7 +40,7 @@
     "thresholdPct": 10,
     "notify": true,
     "addedAt": 1794249205171,
-    "lastCheckedAt": 1796389084436,
+    "lastCheckedAt": 1796396288383,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5d4de05456324fd5a5d1ea3a68b658d6a.jpg",
     "currentPrice": 318684,
     "dutyPrice": 45794,
@@ -57,10 +57,10 @@
     "thresholdPct": 10,
     "notify": true,
     "addedAt": 1794249225768,
-    "lastCheckedAt": 1796389099817,
+    "lastCheckedAt": 1796396304988,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfc4103440f6d4e2da609298687e45cbeV.jpg",
     "currentPrice": 312294,
-    "dutyPrice": 44835,
+    "dutyPrice": 45794,
     "lastNotifiedAt": 1794682406099,
     "lastNotifyPrice": 288928
   },
@@ -74,11 +74,11 @@
     "thresholdPct": 10,
     "notify": true,
     "addedAt": 1794249241517,
-    "lastCheckedAt": 1796389114815,
+    "lastCheckedAt": 1796396320809,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S603df4787c2340ebb122fc45e20c142aj.jpg",
-    "currentPrice": 344799,
-    "dutyPrice": 49596,
-    "lastNotifiedAt": 1796360382980,
-    "lastNotifyPrice": 327412
+    "currentPrice": 514624,
+    "dutyPrice": 75070,
+    "lastNotifiedAt": 1796396320809,
+    "lastNotifyPrice": 514624
   }
 ]
