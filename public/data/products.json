@@ -9,11 +9,11 @@
     "thresholdPct": 3,
     "notify": true,
     "addedAt": 1793978460143,
-    "lastCheckedAt": 1796410664294,
-    "currentPrice": 473435,
+    "lastCheckedAt": 1796457919060,
+    "currentPrice": 318588,
     "targetPrice": 280000,
-    "lastNotifiedAt": 1796396264502,
-    "lastNotifyPrice": 473435
+    "lastNotifiedAt": 1796457919269,
+    "lastNotifyPrice": 318588
   },
   {
     "id": "e64b2f25-f835-4da6-af73-01860f4cce44",
@@ -22,13 +22,15 @@
     "name": "SZBOX Ryzen AI MAX 395 Мини-ПК Gaming 128 ГБ LPDDR5X 128GB",
     "brand": "Нет бренда",
     "marketplace": "wb",
-    "image": "https://basket-50.wbbasket.ru/vol17042/part1704280/1704280114/images/big/1.webp?picsUpdate=0",
+    "image": "https://mow-basket-cdn-36.geobasket.ru/vol17042/part1704280/1704280114/images/big/1.webp?picsUpdate=0",
     "thresholdPct": 5,
     "notify": true,
     "addedAt": 1794080011028,
-    "lastCheckedAt": 1796410671489,
-    "currentPrice": 318682,
-    "targetPrice": 300000
+    "lastCheckedAt": 1796457928813,
+    "currentPrice": 338241,
+    "targetPrice": 300000,
+    "lastNotifiedAt": 1796457928813,
+    "lastNotifyPrice": 338241
   },
   {
     "id": "85fc8753-d85e-46ac-88b4-870184aac46e",
@@ -40,10 +42,10 @@
     "thresholdPct": 10,
     "notify": true,
     "addedAt": 1794249205171,
-    "lastCheckedAt": 1796410686434,
+    "lastCheckedAt": 1796457949144,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5d4de05456324fd5a5d1ea3a68b658d6a.jpg",
-    "currentPrice": 318684,
-    "dutyPrice": 45794,
+    "currentPrice": 318489,
+    "dutyPrice": 45754,
     "lastNotifiedAt": 1794682391696,
     "lastNotifyPrice": 295158
   },
@@ -57,10 +59,10 @@
     "thresholdPct": 10,
     "notify": true,
     "addedAt": 1794249225768,
-    "lastCheckedAt": 1796410703486,
+    "lastCheckedAt": 1796457966414,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfc4103440f6d4e2da609298687e45cbeV.jpg",
-    "currentPrice": 312294,
-    "dutyPrice": 45794,
+    "currentPrice": 312104,
+    "dutyPrice": 45754,
     "lastNotifiedAt": 1794682406099,
     "lastNotifyPrice": 288928
   },
@@ -74,11 +76,11 @@
     "thresholdPct": 10,
     "notify": true,
     "addedAt": 1794249241517,
-    "lastCheckedAt": 1796410719838,
+    "lastCheckedAt": 1796457983275,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S603df4787c2340ebb122fc45e20c142aj.jpg",
-    "currentPrice": 514624,
-    "dutyPrice": 75070,
-    "lastNotifiedAt": 1796396320809,
-    "lastNotifyPrice": 514624
+    "currentPrice": 344588,
+    "dutyPrice": 49554,
+    "lastNotifiedAt": 1796457983275,
+    "lastNotifyPrice": 344588
   }
 ]
