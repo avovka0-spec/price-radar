@@ -31,22 +31,5 @@
     "dutyPrice": 45642,
     "lastNotifiedAt": 1794682391696,
     "lastNotifyPrice": 295158
-  },
-  {
-    "id": "d566634e-b8f0-4a40-a117-50a2a4986136",
-    "sku": "ali:click:u7onq1o",
-    "url": "https://aliexpress.ru/item/1005009606757380.html?businessType=ProductDetail&sku_id=12000059724579278&spreadType=socialShare&srcSns=sns_More&utm_medium=sharing",
-    "name": "SZBOX FEVM FAEX1 AMD Ryzen AI MAX+395 Мини-ПК",
-    "brand": "",
-    "marketplace": "ali",
-    "thresholdPct": 10,
-    "notify": true,
-    "addedAt": 1794249225768,
-    "lastCheckedAt": 1796708884474,
-    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfc4103440f6d4e2da609298687e45cbeV.jpg",
-    "currentPrice": 311304,
-    "dutyPrice": 45642,
-    "lastNotifiedAt": 1794682406099,
-    "lastNotifyPrice": 288928
   }
 ]
