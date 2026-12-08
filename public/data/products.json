@@ -65,22 +65,5 @@
     "dutyPrice": 45642,
     "lastNotifiedAt": 1794682406099,
     "lastNotifyPrice": 288928
-  },
-  {
-    "id": "f0790d57-656e-44bd-b89d-7ae8fb57a6b8",
-    "sku": "ali:click:e9onq18",
-    "url": "https://aliexpress.ru/item/1005009728386912.html?businessType=ProductDetail&sku_id=12000059818526886&spreadType=socialShare&srcSns=sns_More&utm_medium=sharing",
-    "name": "Мини-ПК GMKtec EVO-X2 Next Gen AMD Ryzen AI Max+",
-    "brand": "",
-    "marketplace": "ali",
-    "thresholdPct": 10,
-    "notify": true,
-    "addedAt": 1794249241517,
-    "lastCheckedAt": 1796708900283,
-    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S603df4787c2340ebb122fc45e20c142aj.jpg",
-    "currentPrice": 343705,
-    "dutyPrice": 49433,
-    "lastNotifiedAt": 1796708900323,
-    "lastNotifyPrice": 343705
   }
 ]
