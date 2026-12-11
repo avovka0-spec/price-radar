@@ -9,11 +9,11 @@
     "thresholdPct": 3,
     "notify": true,
     "addedAt": 1793978460143,
-    "lastCheckedAt": 1796921864703,
-    "currentPrice": 473390,
+    "lastCheckedAt": 1796969262273,
+    "currentPrice": 319106,
     "targetPrice": 280000,
-    "lastNotifiedAt": 1796914664039,
-    "lastNotifyPrice": 473390
+    "lastNotifiedAt": 1796969262344,
+    "lastNotifyPrice": 319106
   },
   {
     "id": "85fc8753-d85e-46ac-88b4-870184aac46e",
@@ -25,10 +25,10 @@
     "thresholdPct": 10,
     "notify": true,
     "addedAt": 1794249205171,
-    "lastCheckedAt": 1796921880633,
+    "lastCheckedAt": 1796969276512,
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5d4de05456324fd5a5d1ea3a68b658d6a.jpg",
     "currentPrice": 317522,
-    "dutyPrice": 45623,
+    "dutyPrice": 45615,
     "lastNotifiedAt": 1794682391696,
     "lastNotifyPrice": 295158
   }
